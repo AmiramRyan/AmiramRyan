@@ -5,4 +5,3 @@ I enjoy building scalable applications, automating processes, and crafting solut
 Currently seeking new opportunities in Full-Stack, Backend, or QA Automation roles.
 
 Reach out: amiramlevin2@gmail.com
-Portfolio: https://amiramlevin.xyz
