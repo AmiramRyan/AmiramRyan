@@ -1,4 +1,4 @@
-Hi, I’m Amiram Levin a passionate FullStack Developer with a focus on clean code, robust backend systems, and intuitive UIs.
+Hi, I’m Amiram Levin a passionate AI Engineer and FullStack Developer with a focus on clean code, robust backend systems, and intuitive UIs.
 Experienced in .NET, Java, Python, React, and MongoDB.
 I enjoy building scalable applications, automating processes, and crafting solutions that make a difference.
 
